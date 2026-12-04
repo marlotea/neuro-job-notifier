@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-03",
-  "checked_at": "2026-12-03T22:53:37+00:00",
+  "updated": "2026-12-04",
+  "checked_at": "2026-12-04T12:06:19+00:00",
   "jobs": [
     {
       "id": "greenhouse:8197808003",
@@ -25,18 +25,6 @@
       "first_seen": "2026-11-24",
       "source": "ashby/metamorphic",
       "reason": "Watchlist company (every early-career role counts)"
-    },
-    {
-      "id": "simplify:42c18703-03b0-4206-9280-c89c414cffec",
-      "company": "Amazon",
-      "title": "Software Development Engineer 1 - Inference models optimization - AWS Neuron Inference",
-      "url": "https://amazon.jobs/en/jobs/10598223/software-development-engineer-i-inference-models-optimization-aws-neuron-inference",
-      "location": "Cupertino, CA",
-      "kind": "new_grad",
-      "posted_at": "2026-11-11",
-      "first_seen": "2026-11-24",
-      "source": "simplify",
-      "reason": "Keyword \"Neuron\" in title"
     },
     {
       "id": "simplify:2d42317b-c10d-4927-bc20-dd43c84db244",
