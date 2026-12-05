@@ -1,7 +1,43 @@
 {
-  "updated": "2026-12-04",
-  "checked_at": "2026-12-04T22:26:09+00:00",
+  "updated": "2026-12-05",
+  "checked_at": "2026-12-05T05:16:30+00:00",
   "jobs": [
+    {
+      "id": "simplify:4ddd3857-d361-49d5-8681-942b34a1fbb4",
+      "company": "Amazon",
+      "title": "Software Development Engineer - AWS Neuron Graph Compiler",
+      "url": "https://amazon.jobs/en/jobs/10621439/software-development-engineer-aws-neuron-graph-compiler",
+      "location": "Cupertino, CA",
+      "kind": "new_grad",
+      "posted_at": "2026-12-04",
+      "first_seen": "2026-12-05",
+      "source": "simplify",
+      "reason": "Keyword \"Neuron\" in title"
+    },
+    {
+      "id": "simplify:cb1246d1-18ec-4d2c-a6e8-5c117fc3b8d9",
+      "company": "Abbott",
+      "title": "Electrical Engineer 1 - Neuromodulation",
+      "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers2/job/United-States---Texas---Plano/Electrical-Engineer-I-Neuromodulation_31169127",
+      "location": "Plano, TX",
+      "kind": "new_grad",
+      "posted_at": "2026-12-04",
+      "first_seen": "2026-12-05",
+      "source": "simplify",
+      "reason": "Keyword \"Neuromodulation\" in title"
+    },
+    {
+      "id": "simplify:858126f9-d591-4df6-adc0-a13492b1c3e5",
+      "company": "Abbott",
+      "title": "Electrical Engineer 1 - Neuromodulation",
+      "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---Texas---Plano/Electrical-Engineer-I-Neuromodulation_31169127-1",
+      "location": "Plano, TX",
+      "kind": "new_grad",
+      "posted_at": "2026-12-04",
+      "first_seen": "2026-12-05",
+      "source": "simplify",
+      "reason": "Keyword \"Neuromodulation\" in title"
+    },
     {
       "id": "greenhouse:8197808003",
       "company": "Neuralink",
