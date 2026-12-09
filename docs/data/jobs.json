@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-08",
-  "checked_at": "2026-12-08T09:03:38+00:00",
+  "updated": "2026-12-09",
+  "checked_at": "2026-12-09T01:13:41+00:00",
   "jobs": [
+    {
+      "id": "simplify:a9bbca2c-3966-4030-a4be-2667fbbae748",
+      "company": "Johns Hopkins Applied Physics Laboratory",
+      "title": "Neural Engineering Intern - Neural Engineering",
+      "url": "https://careers.jhuapl.edu/jobs/61116?icims=1&lang=en-us",
+      "location": "Laurel, MD",
+      "kind": "internship",
+      "posted_at": "2026-12-08",
+      "first_seen": "2026-12-09",
+      "source": "simplify",
+      "reason": "Keyword \"Neural\" in title"
+    },
     {
       "id": "simplify:4ddd3857-d361-49d5-8681-942b34a1fbb4",
       "company": "Amazon",
