@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-10T12:06:50+00:00",
+  "checked_at": "2026-12-11T07:31:57+00:00",
   "categories": [
     {
       "id": "invasive-bci",
@@ -225,7 +225,7 @@
       "linkedin": "https://www.linkedin.com/company/100483628",
       "careers_url": "https://jobs.lever.co/subsense",
       "tracked": true,
-      "open_jobs": 1
+      "open_jobs": 0
     },
     {
       "name": "Sabi",

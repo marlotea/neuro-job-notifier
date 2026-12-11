@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-10",
-  "checked_at": "2026-12-10T12:06:50+00:00",
+  "updated": "2026-12-11",
+  "checked_at": "2026-12-11T07:31:57+00:00",
   "jobs": [
     {
       "id": "simplify:a9bbca2c-3966-4030-a4be-2667fbbae748",
@@ -13,18 +13,6 @@
       "first_seen": "2026-12-09",
       "source": "simplify",
       "reason": "Keyword \"Neural\" in title"
-    },
-    {
-      "id": "simplify:4ddd3857-d361-49d5-8681-942b34a1fbb4",
-      "company": "Amazon",
-      "title": "Software Development Engineer - AWS Neuron Graph Compiler",
-      "url": "https://amazon.jobs/en/jobs/10621439/software-development-engineer-aws-neuron-graph-compiler",
-      "location": "Cupertino, CA",
-      "kind": "new_grad",
-      "posted_at": "2026-12-04",
-      "first_seen": "2026-12-05",
-      "source": "simplify",
-      "reason": "Keyword \"Neuron\" in title"
     },
     {
       "id": "simplify:cb1246d1-18ec-4d2c-a6e8-5c117fc3b8d9",
@@ -72,18 +60,6 @@
       "posted_at": "2026-11-21",
       "first_seen": "2026-11-24",
       "source": "ashby/metamorphic",
-      "reason": "Watchlist company (every early-career role counts)"
-    },
-    {
-      "id": "simplify:2d42317b-c10d-4927-bc20-dd43c84db244",
-      "company": "Subsense",
-      "title": "Electrical Engineer",
-      "url": "https://jobs.lever.co/subsense/5d721ba5-6aa5-4a62-8ae2-c938c836d7a1/apply",
-      "location": "Mountain View, CA",
-      "kind": "new_grad",
-      "posted_at": "2026-11-07",
-      "first_seen": "2026-11-24",
-      "source": "simplify",
       "reason": "Watchlist company (every early-career role counts)"
     },
     {
