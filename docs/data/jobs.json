@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-12",
-  "checked_at": "2026-12-12T07:33:12+00:00",
+  "checked_at": "2026-12-12T12:59:48+00:00",
   "jobs": [
     {
       "id": "simplify:a9bbca2c-3966-4030-a4be-2667fbbae748",
@@ -181,18 +181,6 @@
       "first_seen": "2026-11-24",
       "source": "simplify",
       "reason": "Keyword \"Neural\" in title"
-    },
-    {
-      "id": "simplify:ea08c6c8-892c-4350-84a7-0e279db538a4",
-      "company": "Neuralink",
-      "title": "Electrical Engineer - Implant Embedded Systems",
-      "url": "https://boards.greenhouse.io/neuralink/jobs/7702524003",
-      "location": "Austin, TX; South SF",
-      "kind": "new_grad",
-      "posted_at": "2026-04-16",
-      "first_seen": "2026-11-24",
-      "source": "simplify",
-      "reason": "Watchlist company (every early-career role counts)"
     },
     {
       "id": "greenhouse:7702527003",

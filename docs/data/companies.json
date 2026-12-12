@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-12T07:33:12+00:00",
+  "checked_at": "2026-12-12T12:59:48+00:00",
   "categories": [
     {
       "id": "invasive-bci",
@@ -35,7 +35,7 @@
       "linkedin": "https://www.linkedin.com/company/neuralink",
       "careers_url": "https://neuralink.com/careers/",
       "tracked": true,
-      "open_jobs": 21
+      "open_jobs": 20
     },
     {
       "name": "Synchron",
