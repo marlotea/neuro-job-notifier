@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-14",
-  "checked_at": "2026-12-14T11:37:37+00:00",
+  "updated": "2026-12-15",
+  "checked_at": "2026-12-15T11:56:02+00:00",
   "jobs": [
     {
       "id": "simplify:a9bbca2c-3966-4030-a4be-2667fbbae748",
@@ -53,7 +53,7 @@
     {
       "id": "ashby:cf518648-4e65-4f7d-aa05-f01066d8bd8a",
       "company": "Metamorphic",
-      "title": "Research and Engineering Intern (Summer 2027)",
+      "title": "Research and Engineering PhD Intern (Summer 2027)",
       "url": "https://jobs.ashbyhq.com/metamorphic/cf518648-4e65-4f7d-aa05-f01066d8bd8a",
       "location": "Palo Alto",
       "kind": "internship",
