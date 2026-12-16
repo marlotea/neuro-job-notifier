@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-15",
-  "checked_at": "2026-12-15T17:41:20+00:00",
+  "updated": "2026-12-16",
+  "checked_at": "2026-12-16T07:20:01+00:00",
   "jobs": [
     {
       "id": "simplify:a9bbca2c-3966-4030-a4be-2667fbbae748",
@@ -144,18 +144,6 @@
       "posted_at": "2026-10-09",
       "first_seen": "2026-11-24",
       "source": "greenhouse/neuralink",
-      "reason": "Watchlist company (every early-career role counts)"
-    },
-    {
-      "id": "simplify:ddfacb50-7b30-40f1-ad9c-d18ea7fec641",
-      "company": "Neuralink",
-      "title": "Robotics Engineer",
-      "url": "https://boards.greenhouse.io/neuralink/jobs/8005705003",
-      "location": "Austin, TX; South SF",
-      "kind": "new_grad",
-      "posted_at": "2026-09-25",
-      "first_seen": "2026-11-24",
-      "source": "simplify",
       "reason": "Watchlist company (every early-career role counts)"
     },
     {
