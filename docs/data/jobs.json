@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-18",
-  "checked_at": "2026-12-18T03:15:16+00:00",
+  "checked_at": "2026-12-18T19:37:01+00:00",
   "jobs": [
     {
       "id": "simplify:365a4f58-ffb0-4533-8501-02efceeec941",
@@ -168,18 +168,6 @@
       "posted_at": "2026-10-12",
       "first_seen": "2026-11-24",
       "source": "ashby/bridgeneurotech",
-      "reason": "Watchlist company (every early-career role counts)"
-    },
-    {
-      "id": "simplify:b4f29a88-6c81-4e77-b066-260acc9ce202",
-      "company": "Bridge Neurotech",
-      "title": "Machine Learning Software Engineer Intern",
-      "url": "https://jobs.ashbyhq.com/bridgeneurotech/50041fa1-417b-4269-8675-8c8746ed93bf/application?embed=true",
-      "location": "Redwood City, CA",
-      "kind": "internship",
-      "posted_at": "2026-10-12",
-      "first_seen": "2026-12-18",
-      "source": "simplify",
       "reason": "Watchlist company (every early-career role counts)"
     },
     {
