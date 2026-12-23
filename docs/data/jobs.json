@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22",
-  "checked_at": "2026-12-22T20:44:58+00:00",
+  "updated": "2026-12-23",
+  "checked_at": "2026-12-23T04:03:19+00:00",
   "jobs": [
     {
       "id": "greenhouse:4552580009",
@@ -180,18 +180,6 @@
       "posted_at": "2026-10-12",
       "first_seen": "2026-11-24",
       "source": "ashby/bridgeneurotech",
-      "reason": "Watchlist company (every early-career role counts)"
-    },
-    {
-      "id": "greenhouse:8020751003",
-      "company": "Neuralink",
-      "title": "Histopathology Intern",
-      "url": "https://boards.greenhouse.io/neuralink/jobs/8020751003?gh_jid=8020751003",
-      "location": "Austin, Texas, United States",
-      "kind": "internship",
-      "posted_at": "2026-10-09",
-      "first_seen": "2026-11-24",
-      "source": "greenhouse/neuralink",
       "reason": "Watchlist company (every early-career role counts)"
     },
     {
