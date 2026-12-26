@@ -1,7 +1,43 @@
 {
   "updated": "2026-12-26",
-  "checked_at": "2026-12-26T03:52:03+00:00",
+  "checked_at": "2026-12-26T19:20:43+00:00",
   "jobs": [
+    {
+      "id": "simplify:3aeecb63-672a-4f64-98eb-0dfab5c7fc18",
+      "company": "Mitsubishi Electric Research Laboratories",
+      "title": "Neural Spatial Audio Processing Intern",
+      "url": "https://merl.clearcompany.com/careers/jobs/9923d124-595e-12fb-1beb-c553ed993857/apply",
+      "location": "Cambridge, MA",
+      "kind": "internship",
+      "posted_at": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "source": "simplify",
+      "reason": "Keyword \"Neural\" in title"
+    },
+    {
+      "id": "simplify:07399a42-10fa-4e64-9d20-1eef4f5b3dd1",
+      "company": "Mitsubishi Electric Research Laboratories",
+      "title": "Neuromorphic Computing for Future AI Intern",
+      "url": "https://merl.clearcompany.com/careers/jobs/8850695f-c510-e592-9f89-88dc9896f798/apply",
+      "location": "Cambridge, MA",
+      "kind": "internship",
+      "posted_at": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "source": "simplify",
+      "reason": "Keyword \"Neuromorphic\" in title"
+    },
+    {
+      "id": "simplify:178bbde3-d9d1-45d3-94ad-d23198485a0b",
+      "company": "Allen Institute",
+      "title": "ASPIRE Data Intern - Brain Health: Mapping connections between open science resources and precision medicine programs in brain health",
+      "url": "https://alleninstitute.clearcompany.com/careers/jobs/0994e5db-cab2-724b-a02c-2889e340abf6/apply",
+      "location": "Seattle, WA",
+      "kind": "internship",
+      "posted_at": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "source": "simplify",
+      "reason": "Watchlist company (every early-career role counts)"
+    },
     {
       "id": "greenhouse:4552580009",
       "company": "Echo Neurotechnologies",
