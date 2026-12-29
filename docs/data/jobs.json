@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-28",
-  "checked_at": "2026-12-28T03:55:54+00:00",
+  "updated": "2026-12-29",
+  "checked_at": "2026-12-29T00:07:57+00:00",
   "jobs": [
+    {
+      "id": "simplify:102703bf-9f5d-4b55-b9f0-ebc0623ac0dc",
+      "company": "Boston Children's Hospital",
+      "title": "Machine Learning in Brain Image Analysis Intern - COACH College",
+      "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767774",
+      "location": "Boston, MA",
+      "kind": "internship",
+      "posted_at": "2026-12-28",
+      "first_seen": "2026-12-29",
+      "source": "simplify",
+      "reason": "Keyword \"Brain\" in title"
+    },
     {
       "id": "simplify:3aeecb63-672a-4f64-98eb-0dfab5c7fc18",
       "company": "Mitsubishi Electric Research Laboratories",
